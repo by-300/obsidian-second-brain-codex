@@ -1,0 +1,9 @@
+/.demo/
+/.agents/skills/obsidian-second-brain-pro/
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+.DS_Store
+*.bundle

@@ -1,0 +1,2 @@
+# Preserve release inputs byte for byte with any user's core.autocrlf setting.
+* -text

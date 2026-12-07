@@ -1,0 +1,13 @@
+{
+  "edition": "Obsidian Second Brain for Codex",
+  "series": "v0.1.0",
+  "repository": "https://github.com/eugeniughelbur/obsidian-second-brain",
+  "version": "v0.15.0",
+  "commit": "4632e7e383d7885b9fdba07fab469b42eb5abbc8",
+  "license": "MIT",
+  "upstream_inputs": 142,
+  "upstream_fingerprints": "maintenance/source-fingerprint.json",
+  "adapter_inputs": "maintenance/adapter-files.json",
+  "python_dependencies": "vendor/python/SOURCES.json",
+  "workflow_count": 46
+}

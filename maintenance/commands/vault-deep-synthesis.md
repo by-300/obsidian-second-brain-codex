@@ -1,0 +1,2 @@
+# vault-deep-synthesis
+Read references/shared-analysis.md and execute **vault-deep-synthesis** mode for the requested topic, period or domains. Use references/retrieval-workflow.md for evidence. Preserve the mode's scope, source locators, uncertainty and existing AI-first type schema. Return analysis in chat; a request to save follows the owner write contract and references/batch-operations.md. Recap remains read-only unless a separate save is explicitly requested.
